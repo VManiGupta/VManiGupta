@@ -1,6 +1,6 @@
 # 👋 Hi, I'm VV MANI GUPTA
 
-### Associate Software Engineer | Python Developer | Full-Stack Developer
+### Software Engineer | Python Developer | Full-Stack Developer
 
 🎓 Final-year B.Tech Information Technology student (2023–2027)
 
